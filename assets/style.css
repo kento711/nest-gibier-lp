@@ -193,7 +193,7 @@ footer{border-top:1px solid var(--line);padding:90px 0 40px;background:#0a0908}
 
 /* 3 肉の質（新設） */
 .quality{background:var(--bg);padding-bottom:0}
-.q-points{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3a342d}
+.q-points{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3a342d}
 .q-pt{padding:30px 26px 34px 0;border-bottom:1px solid var(--line)}
 .q-pt + .q-pt{padding-left:26px;border-left:1px solid var(--line)}
 .q-pt .mono{font-size:11px;color:var(--ember)}
