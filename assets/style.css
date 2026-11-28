@@ -107,9 +107,9 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 /* 3 video */
 .video-frame{position:relative;aspect-ratio:16/9;max-width:1040px;margin:0 auto}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
-.sec-h h2.vtitle{font-size:30px;line-height:1.55;letter-spacing:.04em}
+.vsub{max-width:1040px;margin:-36px auto 26px;font-size:14px;color:var(--mute);letter-spacing:.04em}
 .chapters{max-width:1040px;margin:30px auto 0}
-.chap-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.chap-h{display:flex;justify-content:flex-end;align-items:baseline;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .chap-h .k{font-size:11px;letter-spacing:.3em;color:var(--ember);word-break:keep-all}
 .yt-link{font-size:13px;color:var(--sub);letter-spacing:.08em;border-bottom:1px solid #4a433a;white-space:nowrap}
 .chapters ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
@@ -127,6 +127,11 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 .cut h4{font-family:var(--serif);font-size:24px;letter-spacing:.12em;font-weight:600}
 .cut .en{font-size:11px;letter-spacing:.3em;color:var(--mute);font-family:var(--mono)}
 .cut p{font-size:13px;line-height:1.9;color:#bdb4a5;padding-top:12px}
+/* 在庫のある部位（ロース・バラ）だけを大きく */
+.gal-stock{grid-template-columns:repeat(2,1fr);gap:28px}
+.gal-stock .cut .slab{aspect-ratio:16/10}
+.gal-stock .cut h4{font-size:28px}
+.cuts-note{margin-top:34px;font-size:15px;color:var(--sub)}
 .stock-tag{display:inline-block;font-size:11px;letter-spacing:.14em;color:#140f0b;background:var(--ember);padding:2px 9px;margin-right:8px}
 
 /* 5 price */
@@ -250,10 +255,13 @@ footer{border-top:1px solid var(--line);padding:90px 0 40px;background:#0a0908}
   .reel-cap p{font-size:12px}
   /* SPは「写真→説明」を2枚ずつ */
   .reel-sp{display:flex;flex-direction:column}
-              .sec-h h2.vtitle{font-size:21px}
+  .vsub{margin:-18px 0 20px;font-size:13px}
   .chapters ol{grid-template-columns:1fr}
   .chapters li a{font-size:14px;padding:14px 0}
   .gal{grid-template-columns:1fr 1fr;gap:14px}
+  .gal-stock .cut .slab{aspect-ratio:4/5}
+  .gal-stock .cut h4{font-size:21px}
+  .cuts-note{margin-top:24px;font-size:14px}
   .cut h4{font-size:19px}
   .cut .en{display:none}
   .cut p{font-size:12px}

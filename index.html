@@ -10,7 +10,7 @@
   ・line       … NEST公式LINEの友だち追加URL
   ・hp         … NEST公式ホームページ
   ・instagram  … NEST Instagram（既知）
-  ・orderForm  … 飲食店向け注文フォーム（未作成のため、いまは公式LINEへ）
+  ・order      … 飲食店・事業者の方のご注文・ご相談（いまは公式LINE）
   ・youtubeId  … 動画枠のYouTube動画ID（目次の時刻再生に使う。iframeのsrcと目次のhrefも同じIDに）
 ====================================================================== -->
 <script>
@@ -18,20 +18,20 @@ window.NEST_CONFIG = {
   line:      "https://lin.ee/xPHaqoLh",
   hp:        "https://www.niigatanest.com/",
   instagram: "https://www.instagram.com/nest.niigata/",
-  orderForm: "https://lin.ee/xPHaqoLh",  // 注文フォームができるまでは公式LINEへ
+  order:     "https://lin.ee/xPHaqoLh",  // ご注文・ご相談の窓口（公式LINE）
   youtubeId: "OFSA8nwOHog"
 };
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=ced4a72e">
+<link rel="stylesheet" href="assets/style.css?v=3bc8f181">
 </head>
 <body id="top">
 
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="assets/img/nest_logo_white.png" alt="NEST 未来里山技術機構"><span>× 森の恵み工房<small>NAGAOKA SATOYAMA GIBIER</small></span></a>
-  <nav><a href="#about">NESTのジビエ</a><a href="#quality">肉の質</a><a href="#cuts">部位と在庫</a><a href="#price">価格</a><a href="#personal">個人の方へ</a><a class="cta" href="#chefs">飲食店の方へ</a></nav>
+  <nav><a href="#quality">肉の質</a><a href="#about">NESTのジビエ</a><a href="#cuts">部位と在庫</a><a href="#price">価格</a><a href="#personal">個人の方へ</a><a class="cta" href="#chefs">飲食店の方へ</a></nav>
 </div></header>
 
 <!-- 1 最初の画面 -->
@@ -39,7 +39,7 @@ window.NEST_CONFIG = {
   <div class="hero-copy">
     <div class="eyebrow">FOR CHEFS ／ 料理人の方へ</div>
     <h1>山の一頭を、<br>一皿の主役に。</h1>
-    <p class="lead">新潟・長岡の里山で、獣害対策の有害捕獲により捕らえたイノシシ。2026年2月に長岡市にできた解体施設と連携し、飲食店・事業者の方へお届けします。</p>
+    <p class="lead kw">長岡の里山で<wbr>獲れたイノシシを、<wbr>保健所の許可を受けた<wbr>施設で解体。<wbr>1kgから、<wbr>公式LINEで<wbr>ご注文いただけます。</p>
     <div class="btns">
       <a class="btn pri" href="#chefs">飲食店の方へ <span>→</span></a>
       <a class="btn sec" href="#cuts">部位と在庫を見る</a>
@@ -57,9 +57,37 @@ window.NEST_CONFIG = {
   </div></div>
 </div>
 
-<!-- 2 NESTのジビエとは（案03「山の記録」の写真の連続） -->
+<!-- 2 肉の質（新設）：書けるのはオーナー確認済みの事実のみ。処理時間・他社比較・数値の創作はしない -->
+<section class="quality" id="quality"><div class="wrap">
+  <div class="sec-h"><span class="no">01</span><h2 class="kw">なぜ、<wbr>NESTの<wbr>ジビエなのか</h2><span class="en">WHY NEST GIBIER</span></div>
+  <div class="intro">
+    <h3>どこで獲れ、どこで解体し、<br>どんな料理になるのか。</h3>
+    <p class="kw">仕入れを決めるときに<wbr>知っておきたいことを、<wbr>まとめました。</p>
+  </div>
+  <div class="q-points">
+    <div class="q-pt"><span class="mono">01</span><h4>保健所の許可を受けた施設で解体</h4><p>2026年2月に長岡市にできた、保健所の許可を受けた解体施設と連携して処理しています。</p></div>
+    <div class="q-pt"><span class="mono">02</span><h4>長岡の里山の、地元の肉</h4><p>長岡の里山で捕獲し、地域で解体したイノシシ肉です。</p></div>
+    <div class="q-pt"><span class="mono">03</span><h4>串・チャーシュー・煮込みまで</h4><p class="kw">焼き・<wbr>煮込み・<wbr>串・<wbr>チャーシュー・<wbr>ハンバーグ・<wbr>ジビエバーガーなど、<wbr>料理の幅があります。</p></div>
+  </div>
+  <div class="q-results">
+    <span class="k">これまでの実績</span>
+    <ul><li class="kw">ツアーで<wbr>プルドポークや<wbr>カツ、<wbr>ジビエバーガーなどが<wbr>好評でした。</li><li class="kw">イベント出店では、<wbr>ルーロー飯や<wbr>イノシシ串などが<wbr>人気です。</li></ul>
+  </div>
+</div>
+<!-- 3 食べた方の声（新設）：名前・属性は付けない。背景はオーナー提供の竹林の写真（2026-11-28） -->
+<div class="voices" id="voices">
+  <img class="voices-bg" src="assets/img/bamboo.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="voices-k">VOICES ／ 食べた方の声</div>
+    <blockquote class="vq"><p>「とても美味しい」</p></blockquote>
+    <blockquote class="vq"><p>「臭いと思っていたが、<br>実際は全然臭くない」</p></blockquote>
+    <a class="btn line voices-cta" href="https://lin.ee/xPHaqoLh" data-link="line">公式LINEで注文・相談する <span>→</span></a>
+  </div>
+</div></section>
+
+<!-- 4 NESTのジビエとは（案03「山の記録」の写真の連続） -->
 <section class="about" id="about"><div class="wrap">
-  <div class="sec-h"><span class="no">01</span><h2>NESTのジビエとは</h2><span class="en">ABOUT OUR GIBIER</span></div>
+  <div class="sec-h"><span class="no">02</span><h2>NESTのジビエとは</h2><span class="en">ABOUT OUR GIBIER</span></div>
   <div class="intro">
     <h3>獣害対策で捕らえた命を、<br>無駄にしないために。</h3>
     <p>里山の田畑を守るための有害捕獲。捕らえたイノシシを、長岡市の解体施設と連携して食肉にし、料理として生かす。山で起きていることを、一皿まで届ける。それが NEST のジビエです。</p>
@@ -81,55 +109,10 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 3 肉の質（新設）：書けるのはオーナー確認済みの事実のみ。処理時間・他社比較・数値の創作はしない -->
-<section class="quality" id="quality"><div class="wrap">
-  <div class="sec-h"><span class="no">02</span><h2 class="kw">なぜ、<wbr>NESTの<wbr>ジビエなのか</h2><span class="en">WHY NEST GIBIER</span></div>
-  <div class="intro">
-    <h3>どこで獲れ、どこで解体し、<br>どんな料理になるのか。</h3>
-    <p class="kw">仕入れを決めるときに<wbr>知っておきたいことを、<wbr>まとめました。</p>
-  </div>
-  <div class="q-points">
-    <div class="q-pt"><span class="mono">01</span><h4>保健所の許可を受けた施設で解体</h4><p>2026年2月に長岡市にできた、保健所の許可を受けた解体施設と連携して処理しています。</p></div>
-    <div class="q-pt"><span class="mono">02</span><h4>長岡の里山の、地元の肉</h4><p>長岡の里山で捕獲し、地域で解体したイノシシ肉です。</p></div>
-    <div class="q-pt"><span class="mono">03</span><h4>焼きから煮込みまで</h4><p class="kw">焼き・<wbr>煮込み・<wbr>串・<wbr>チャーシュー・<wbr>ハンバーグ・<wbr>ジビエバーガーなど、<wbr>料理の幅があります。</p></div>
-  </div>
-  <div class="q-results">
-    <span class="k">これまでの実績</span>
-    <ul><li class="kw">ツアーで<wbr>プルドポークや<wbr>カツ、<wbr>ジビエバーガーなどが<wbr>好評でした。</li><li class="kw">イベント出店では、<wbr>ルーロー飯や<wbr>イノシシ串などが<wbr>人気です。</li></ul>
-  </div>
-</div>
-<!-- 4 食べた方の声（新設）：名前・属性は付けない。背景はオーナー提供の竹林の写真（2026-11-28） -->
-<div class="voices" id="voices">
-  <img class="voices-bg" src="assets/img/bamboo.jpg" alt="" loading="lazy">
-  <div class="wrap">
-    <div class="voices-k">VOICES ／ 食べた方の声</div>
-    <blockquote class="vq"><p>「とても美味しい」</p></blockquote>
-    <blockquote class="vq"><p>「臭いと思っていたが、<br>実際は全然臭くない」</p></blockquote>
-    <a class="btn line voices-cta" href="https://lin.ee/xPHaqoLh" data-link="line">公式LINEで注文・相談する <span>→</span></a>
-  </div>
-</div></section>
-
-<!-- 5 動画：NEST公式YouTube。iframeはJSなしでも再生でき、目次はJSがあれば埋め込みをその時刻から再生、なければYouTubeで開く -->
-<section id="movie"><div class="wrap">
-  <div class="sec-h"><span class="no">03</span><h2 class="vtitle">なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実</h2><span class="en">MOVIE</span></div>
-  <div class="video-frame" data-youtube>
-    <iframe src="https://www.youtube-nocookie.com/embed/OFSA8nwOHog?rel=0&amp;playsinline=1" title="なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-  </div>
-  <div class="chapters">
-    <div class="chap-h"><span class="k">FOR CHEFS ／ 料理人の方へ</span><a class="yt-link" href="https://www.youtube.com/watch?v=OFSA8nwOHog">YouTubeで見る →</a></div>
-    <ol>
-      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=450s" data-start="450"><span class="t">07:30</span><span class="c">肉質を左右する罠と処理</span></a></li>
-      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=520s" data-start="520"><span class="t">08:40</span><span class="c">熟練者は個体を選んで獲る</span></a></li>
-      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=652s" data-start="652"><span class="t">10:52</span><span class="c">個体差を味わう食文化</span></a></li>
-      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=820s" data-start="820"><span class="t">13:40</span><span class="c">被害地域へ肉を還元する</span></a></li>
-    </ol>
-  </div>
-</div></section>
-
-<!-- 6 部位と在庫 -->
+<!-- 5 部位と在庫 -->
 <section class="cuts" id="cuts"><div class="wrap">
-  <div class="sec-h"><span class="no">04</span><h2>部位と在庫</h2><span class="en">CUTS</span></div>
-  <div class="gal">
+  <div class="sec-h"><span class="no">03</span><h2>部位と在庫</h2><span class="en">CUTS</span></div>
+  <div class="gal gal-stock">
     <div class="cut stock">
       <!-- 写真差し替え：ロース（赤身）のブロック -->
       <div class="slab" data-photo="ロース（赤身）のブロック"><span class="mark"></span><span class="big">背</span><span class="lbl">No.01 ロース<small>LOIN</small></span></div>
@@ -142,24 +125,13 @@ window.NEST_CONFIG = {
       <div class="meta"><h4>バラ</h4><span class="en">BELLY</span></div>
       <p><span class="stock-tag">在庫あり</span>赤身</p>
     </div>
-    <div class="cut tbd">
-      <!-- 写真差し替え：モモのブロック（取扱い確認後） -->
-      <div class="slab" data-photo="モモのブロック"><span class="mark"></span><span class="big">腿</span><span class="lbl">No.03 モモ<small>LEG</small></span></div>
-      <div class="meta"><h4>モモ</h4><span class="en">LEG</span></div>
-      <p>取扱い：<span class="tbc">確認中</span></p>
-    </div>
-    <div class="cut tbd">
-      <!-- 写真差し替え：ウデのブロック（取扱い確認後） -->
-      <div class="slab" data-photo="ウデ（肩）のブロック" style="--gx:65%;--gy:50%"><span class="mark"></span><span class="big">肩</span><span class="lbl">No.04 ウデ<small>SHOULDER</small></span></div>
-      <div class="meta"><h4>ウデ</h4><span class="en">SHOULDER</span></div>
-      <p>取扱い：<span class="tbc">確認中</span></p>
-    </div>
   </div>
+  <p class="cuts-note kw">猟期分の部位は、<wbr>順次ご案内します。</p>
 </div></section>
 
 <!-- 6 価格と条件 -->
 <section id="price"><div class="wrap">
-  <div class="sec-h"><span class="no">05</span><h2>価格と条件</h2><span class="en">PRICE &amp; TERMS</span></div>
+  <div class="sec-h"><span class="no">04</span><h2>価格と条件</h2><span class="en">PRICE &amp; TERMS</span></div>
   <div class="price-grid">
     <div class="price-card slab"><span class="mark"></span>
       <div class="k">現在の在庫 ／ バラ・ロース（赤身）</div>
@@ -168,7 +140,7 @@ window.NEST_CONFIG = {
     </div>
     <dl class="terms">
       <div><dt>猟期分の価格</dt><dd>部位ごとに価格を再設定する予定です。</dd></div>
-      <div><dt>最小ロット</dt><dd>1kgから</dd></div>
+      <div><dt>最小ロット</dt><dd>1kgから（お試しの仕入れにも）</dd></div>
       <div><dt>送料</dt><dd>実費（ご注文時にご案内）</dd></div>
       <div><dt>お支払い方法</dt><dd>請求書払い、またはSquareでのお支払い（LINEかメールでご案内）</dd></div>
     </dl>
@@ -177,7 +149,7 @@ window.NEST_CONFIG = {
 
 <!-- 7 飲食店の方へ -->
 <section class="chefs" id="chefs"><div class="wrap">
-  <div class="sec-h"><span class="no">06</span><h2>飲食店・事業者の方へ</h2><span class="en">HOW TO ORDER</span></div>
+  <div class="sec-h"><span class="no">05</span><h2>飲食店・事業者の方へ</h2><span class="en">HOW TO ORDER</span></div>
   <div class="steps">
     <div class="step"><div class="n">1</div><h5>公式LINEに登録</h5><p>NEST公式LINEを友だち追加してください。</p></div>
     <div class="step"><div class="n">2</div><h5>在庫と価格のご案内</h5><p class="kw">その時の部位・量・価格を<wbr>LINEで<wbr>お知らせします。</p></div>
@@ -186,11 +158,29 @@ window.NEST_CONFIG = {
   </div>
   <div class="order-cta">
     <a class="oc line" href="https://lin.ee/xPHaqoLh" data-link="line"><div><b>公式LINEに登録する</b><span>在庫と価格のご案内はこちらから</span></div><span class="arr">→</span></a>
-    <a class="oc form" href="https://lin.ee/xPHaqoLh" data-link="orderForm"><div><b>公式LINEで注文</b><span>飲食店・事業者の方のご注文</span></div><span class="arr">→</span></a>
+    <a class="oc form" href="https://lin.ee/xPHaqoLh" data-link="order"><div><b>公式LINEで注文・相談する</b><span>飲食店・事業者の方のご注文</span></div><span class="arr">→</span></a>
   </div>
 </div></section>
 
-<!-- 8 個人の方へ -->
+<!-- 8 動画：NEST公式YouTube。iframeはJSなしでも再生でき、目次はJSがあれば埋め込みをその時刻から再生、なければYouTubeで開く -->
+<section id="movie"><div class="wrap">
+  <div class="sec-h"><span class="no">06</span><h2 class="kw">専門家が語る<wbr>「肉質を左右するもの」</h2><span class="en">MOVIE</span></div>
+  <p class="vsub">なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実</p>
+  <div class="video-frame" data-youtube>
+    <iframe src="https://www.youtube-nocookie.com/embed/OFSA8nwOHog?rel=0&amp;playsinline=1" title="なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="chapters">
+    <div class="chap-h"><a class="yt-link" href="https://www.youtube.com/watch?v=OFSA8nwOHog">YouTubeで見る →</a></div>
+    <ol>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=450s" data-start="450"><span class="t">07:30</span><span class="c">肉質を左右する罠と処理</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=520s" data-start="520"><span class="t">08:40</span><span class="c">熟練者は個体を選んで獲る</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=652s" data-start="652"><span class="t">10:52</span><span class="c">個体差を味わう食文化</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=820s" data-start="820"><span class="t">13:40</span><span class="c">被害地域へ肉を還元する</span></a></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 9 個人の方へ -->
 <section class="personal" id="personal"><div class="wrap personal-wrap">
   <div class="band slab"><span class="mark"></span>
     <div>
@@ -202,14 +192,14 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 9 NESTの活動 -->
+<!-- 10 NESTの活動 -->
 <section class="acts" id="nest"><div class="wrap">
   <div class="sec-h"><span class="no">07</span><h2>NESTの活動</h2><span class="en">ABOUT NEST</span></div>
   <!-- 活動カード：写真はオーナー提供（2026-11-28）。人物名・写真内の品名や価格は書かない -->
   <div class="act-cards">
     <article class="act-card">
       <div class="photo natural"><img src="assets/img/act_fence.jpg" alt="田んぼ脇の電気柵" loading="lazy"></div>
-      <div class="body"><span class="mono">01</span><h4>獣害対策</h4><p>里山の田畑を守るための有害捕獲。捕らえたイノシシは、長岡市の解体施設と連携して食肉にしています。</p></div>
+      <div class="body"><span class="mono">01</span><h4>獣害対策</h4><p class="kw">里山の田畑を、<wbr>イノシシの被害から<wbr>守っています。</p></div>
     </article>
     <article class="act-card">
       <div class="photo natural"><img src="assets/img/act_taiken.jpg" alt="ジビエの解体体験の様子" loading="lazy"></div>
@@ -226,7 +216,7 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 10 フッター -->
+<!-- 11 フッター -->
 <footer><div class="wrap">
   <div class="foot">
     <div>
