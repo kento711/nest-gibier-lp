@@ -203,6 +203,7 @@ footer{border-top:1px solid var(--line);padding:90px 0 40px;background:#0a0908}
 .q-results{display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;margin-top:34px;font-size:15px}
 .q-results .k{font-size:12px;letter-spacing:.2em;color:var(--ember);white-space:nowrap}
 .q-results ul{list-style:none;display:flex;gap:10px 32px;flex-wrap:wrap}
+.q-results li{padding-left:18px;text-indent:-18px}
 .q-results li::before{content:"";display:inline-block;width:6px;height:6px;background:var(--ember);margin:0 12px 2px 0;vertical-align:middle}
 
 /* 4 食べた方の声（新設）：竹林の写真を暗く敷き、明朝の大きな引用 */
