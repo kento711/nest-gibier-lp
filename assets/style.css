@@ -25,6 +25,7 @@ a{color:inherit;text-decoration:none}
 
 /* 1〜2文字だけ次の行に回らないよう、<wbr>の位置（文節）でだけ折り返す */
 .kw{word-break:keep-all;overflow-wrap:anywhere}
+.nw{white-space:nowrap}
 /* 対応ブラウザでは、最後の行が短くなりすぎないよう折り返しを整える */
 h1,h2,h3,h4,h5,p,li,dd{text-wrap:pretty}
 
