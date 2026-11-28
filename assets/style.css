@@ -103,7 +103,6 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 .reel-cap .mono{font-size:11px;color:var(--ember)}
 .reel-cap h4{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.08em;margin:8px 0 8px}
 .reel-cap p{font-size:13px;line-height:1.9;color:#b8afa1}
-.about .note{margin-top:46px;font-size:13px;color:var(--mute);display:flex;gap:28px;flex-wrap:wrap}
 
 /* 3 video */
 .video-frame{position:relative;aspect-ratio:16/9;max-width:1040px;margin:0 auto}
