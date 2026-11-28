@@ -25,13 +25,13 @@ window.NEST_CONFIG = {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=c8ff3840">
+<link rel="stylesheet" href="assets/style.css?v=89142c9d">
 </head>
 <body id="top">
 
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="assets/img/nest_logo_white.png" alt="NEST 未来里山技術機構"><span>× 森の恵み工房<small>NAGAOKA SATOYAMA GIBIER</small></span></a>
-  <nav><a href="#about">NESTのジビエ</a><a href="#cuts">部位と在庫</a><a href="#price">価格</a><a href="#personal">個人の方へ</a><a class="cta" href="#chefs">飲食店の方へ</a></nav>
+  <nav><a href="#about">NESTのジビエ</a><a href="#quality">肉の質</a><a href="#cuts">部位と在庫</a><a href="#price">価格</a><a href="#personal">個人の方へ</a><a class="cta" href="#chefs">飲食店の方へ</a></nav>
 </div></header>
 
 <!-- 1 最初の画面 -->
@@ -82,9 +82,38 @@ window.NEST_CONFIG = {
   <div class="note"><span>処理のルール：<span class="tbc">確認中</span></span><span>衛生管理：<span class="tbc">確認中</span></span></div>
 </div></section>
 
-<!-- 3 動画：NEST公式YouTube。iframeはJSなしでも再生でき、目次はJSがあれば埋め込みをその時刻から再生、なければYouTubeで開く -->
+<!-- 3 肉の質（新設）：書けるのはオーナー確認済みの事実のみ。処理時間・他社比較・数値の創作はしない -->
+<section class="quality" id="quality"><div class="wrap">
+  <div class="sec-h"><span class="no">02</span><h2>なぜ、NESTのジビエなのか</h2><span class="en">WHY NEST GIBIER</span></div>
+  <div class="intro">
+    <h3>どこで獲れ、どこで解体し、<br>どんな料理になるのか。</h3>
+    <p>仕入れを決めるときに知っておきたいことを、まとめました。</p>
+  </div>
+  <div class="q-points">
+    <div class="q-pt"><span class="mono">01</span><h4>保健所の許可を受けた施設で解体</h4><p>2026年2月に長岡市にできた、保健所の許可を受けた解体施設と連携して処理しています。</p></div>
+    <div class="q-pt"><span class="mono">02</span><h4>長岡の里山の、地元の肉</h4><p>長岡の里山で捕獲し、地域で解体したイノシシ肉です。</p></div>
+    <div class="q-pt"><span class="mono">03</span><h4>味は豚肉に近い</h4><p>現在の在庫は、猟期前の赤身（バラ・ロース）です。</p></div>
+    <div class="q-pt"><span class="mono">04</span><h4>焼きから煮込みまで</h4><p>焼き・煮込み・串・チャーシュー・ハンバーグ・ジビエバーガーなど、料理の幅があります。</p></div>
+  </div>
+  <div class="q-results">
+    <span class="k">これまでの実績</span>
+    <ul><li>企業視察で、ジビエバーガーが好評でした。</li><li>イベント出店では、イノシシ串がほぼ完売しました。</li></ul>
+  </div>
+</div>
+<!-- 4 食べた方の声（新設）：名前・属性は付けない。背景はオーナー提供の竹林の写真（2026-11-28） -->
+<div class="voices" id="voices">
+  <img class="voices-bg" src="assets/img/bamboo.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="voices-k">VOICES ／ 食べた方の声</div>
+    <blockquote class="vq"><p>「とても美味しい」</p></blockquote>
+    <blockquote class="vq"><p>「臭いと思っていたが、<br>実際は全然臭くない」</p></blockquote>
+    <a class="btn line voices-cta" href="https://lin.ee/xPHaqoLh" data-link="line">公式LINEで注文・相談する <span>→</span></a>
+  </div>
+</div></section>
+
+<!-- 5 動画：NEST公式YouTube。iframeはJSなしでも再生でき、目次はJSがあれば埋め込みをその時刻から再生、なければYouTubeで開く -->
 <section id="movie"><div class="wrap">
-  <div class="sec-h"><span class="no">02</span><h2 class="vtitle">なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実</h2><span class="en">MOVIE</span></div>
+  <div class="sec-h"><span class="no">03</span><h2 class="vtitle">なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実</h2><span class="en">MOVIE</span></div>
   <div class="video-frame" data-youtube>
     <iframe src="https://www.youtube-nocookie.com/embed/OFSA8nwOHog?rel=0&amp;playsinline=1" title="なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
   </div>
@@ -99,9 +128,9 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 4 部位と在庫 -->
+<!-- 6 部位と在庫 -->
 <section class="cuts" id="cuts"><div class="wrap">
-  <div class="sec-h"><span class="no">03</span><h2>部位と在庫</h2><span class="en">CUTS</span></div>
+  <div class="sec-h"><span class="no">04</span><h2>部位と在庫</h2><span class="en">CUTS</span></div>
   <div class="gal">
     <div class="cut stock">
       <!-- 写真差し替え：ロース（赤身）のブロック -->
@@ -130,9 +159,9 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 5 価格と条件 -->
+<!-- 6 価格と条件 -->
 <section id="price"><div class="wrap">
-  <div class="sec-h"><span class="no">04</span><h2>価格と条件</h2><span class="en">PRICE &amp; TERMS</span></div>
+  <div class="sec-h"><span class="no">05</span><h2>価格と条件</h2><span class="en">PRICE &amp; TERMS</span></div>
   <div class="price-grid">
     <div class="price-card slab"><span class="mark"></span>
       <div class="k">現在の在庫 ／ バラ・ロース（赤身）</div>
@@ -148,9 +177,9 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 6 飲食店の方へ -->
+<!-- 7 飲食店の方へ -->
 <section class="chefs" id="chefs"><div class="wrap">
-  <div class="sec-h"><span class="no">05</span><h2>飲食店・事業者の方へ</h2><span class="en">HOW TO ORDER</span></div>
+  <div class="sec-h"><span class="no">06</span><h2>飲食店・事業者の方へ</h2><span class="en">HOW TO ORDER</span></div>
   <div class="steps">
     <div class="step"><div class="n">1</div><h5>公式LINEに登録</h5><p>NEST公式LINEを友だち追加してください。</p></div>
     <div class="step"><div class="n">2</div><h5>在庫と価格のご案内</h5><p>その時の部位・量・価格をLINEでお知らせします。</p></div>
@@ -163,7 +192,7 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 7 個人の方へ -->
+<!-- 8 個人の方へ -->
 <section class="personal" id="personal"><div class="wrap personal-wrap">
   <div class="band slab"><span class="mark"></span>
     <div>
@@ -175,9 +204,9 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 8 NESTの活動 -->
+<!-- 9 NESTの活動 -->
 <section class="acts" id="nest"><div class="wrap">
-  <div class="sec-h"><span class="no">06</span><h2>NESTの活動</h2><span class="en">ABOUT NEST</span></div>
+  <div class="sec-h"><span class="no">07</span><h2>NESTの活動</h2><span class="en">ABOUT NEST</span></div>
   <!-- 活動カード：写真はオーナー提供（2026-11-28）。人物名・写真内の品名や価格は書かない -->
   <div class="act-cards">
     <article class="act-card">
@@ -199,7 +228,7 @@ window.NEST_CONFIG = {
   </div>
 </div></section>
 
-<!-- 9 フッター -->
+<!-- 10 フッター -->
 <footer><div class="wrap">
   <div class="foot">
     <div>
@@ -215,6 +244,9 @@ window.NEST_CONFIG = {
   <div class="copy"><span>© NEST 未来里山技術機構</span><span>このページはサンプルです（写真・一部の情報は差し替え予定）</span></div>
 </div></footer>
 
-<script src="assets/site.js?v=1110ae3d"></script>
+<!-- スマホ用の固定ボタン：ヒーローを過ぎたら表示、注文欄・フッター付近では隠す（site.js） -->
+<a class="sticky-line" href="https://lin.ee/xPHaqoLh" data-link="line">公式LINEで注文 <span>→</span></a>
+
+<script src="assets/site.js?v=990b8447"></script>
 </body>
 </html>

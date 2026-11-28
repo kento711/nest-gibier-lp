@@ -21,4 +21,21 @@
       });
     });
   }
+
+  // スマホの固定ボタン：ヒーローを過ぎたら出し、注文欄・個人の方へ・フッターが見えている間は隠す
+  var sticky = document.querySelector('.sticky-line');
+  var hero = document.querySelector('.hero');
+  if (sticky && hero && 'IntersectionObserver' in window) {
+    var heroVisible = true, blockers = new Set();
+    var update = function () { sticky.classList.toggle('show', !heroVisible && blockers.size === 0); };
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { heroVisible = e.isIntersecting; });
+      update();
+    }).observe(hero);
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.isIntersecting ? blockers.add(e.target) : blockers.delete(e.target); });
+      update();
+    });
+    document.querySelectorAll('.voices-cta, .order-cta, .personal, footer').forEach(function (el) { io.observe(el); });
+  }
 })();
