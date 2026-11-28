@@ -41,7 +41,6 @@ a{color:inherit;text-decoration:none}
 /* オーナー提供の写真は色味をそのまま、周辺だけ少し落とす */
 .photo.natural img{filter:none}
 .reel .photo.natural::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(7,7,6,.45));pointer-events:none}
-.credit{position:absolute;right:10px;bottom:8px;font-size:10px;color:rgba(255,255,255,.7);letter-spacing:.04em}
 
 /* header */
 header{position:absolute;top:0;left:0;right:0;z-index:10;background:linear-gradient(#0e0d0bdd,transparent)}
