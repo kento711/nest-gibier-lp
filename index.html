@@ -11,7 +11,7 @@
   ・hp         … NEST公式ホームページ
   ・instagram  … NEST Instagram（既知）
   ・orderForm  … 飲食店向け注文フォーム（未作成のため、いまは公式LINEへ）
-  ・youtubeId  … 「山本先生とジビエの話」のYouTube動画ID（例 "dQw4w9WgXcQ"）。空なら「近日公開」表示
+  ・youtubeId  … 動画枠のYouTube動画ID（目次の時刻再生に使う。iframeのsrcと目次のhrefも同じIDに）
 ====================================================================== -->
 <script>
 window.NEST_CONFIG = {
@@ -19,7 +19,7 @@ window.NEST_CONFIG = {
   hp:        "https://www.niigatanest.com/",
   instagram: "https://www.instagram.com/nest.niigata/",
   orderForm: "https://lin.ee/xPHaqoLh",  // 注文フォームができるまでは公式LINEへ
-  youtubeId: ""
+  youtubeId: "OFSA8nwOHog"
 };
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,18 +82,20 @@ window.NEST_CONFIG = {
   <div class="note"><span>処理のルール：<span class="tbc">確認中</span></span><span>衛生管理：<span class="tbc">確認中</span></span></div>
 </div></section>
 
-<!-- 3 動画（撮影予定）。NEST_CONFIG.youtubeId を入れると自動で埋め込みに切り替わる -->
+<!-- 3 動画：NEST公式YouTube。iframeはJSなしでも再生でき、目次はJSがあれば埋め込みをその時刻から再生、なければYouTubeで開く -->
 <section id="movie"><div class="wrap">
-  <div class="sec-h"><span class="no">02</span><h2>山本先生とジビエの話</h2><span class="en">MOVIE</span></div>
+  <div class="sec-h"><span class="no">02</span><h2 class="vtitle">なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実</h2><span class="en">MOVIE</span></div>
   <div class="video-frame" data-youtube>
-    <div class="video-thumb slab" data-photo="動画サムネイル（公開後はYouTube埋め込み）">
-      <span class="bg"></span><span class="mark"></span>
-      <span class="soon">近日公開</span>
-      <span class="play"></span>
-      <div class="vt">山本先生とジビエの話</div>
-      <div class="vs">里山の獣害と、いただく命のこと</div>
-      <span class="yt">YouTube</span>
-    </div>
+    <iframe src="https://www.youtube-nocookie.com/embed/OFSA8nwOHog?rel=0&amp;playsinline=1" title="なぜ捕獲した野生動物の多くはジビエにならないのか？知られざる利活用の現実" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="chapters">
+    <div class="chap-h"><span class="k">FOR CHEFS ／ 料理人の方へ</span><a class="yt-link" href="https://www.youtube.com/watch?v=OFSA8nwOHog">YouTubeで見る →</a></div>
+    <ol>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=450s" data-start="450"><span class="t">07:30</span><span class="c">肉質を左右する罠と処理</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=520s" data-start="520"><span class="t">08:40</span><span class="c">熟練者は個体を選んで獲る</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=652s" data-start="652"><span class="t">10:52</span><span class="c">個体差を味わう食文化</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=OFSA8nwOHog&amp;t=820s" data-start="820"><span class="t">13:40</span><span class="c">被害地域へ肉を還元する</span></a></li>
+    </ol>
   </div>
 </div></section>
 

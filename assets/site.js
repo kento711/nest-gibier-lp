@@ -9,10 +9,16 @@
     a.href = url;
   });
 
-  // 動画IDが入ったら、サムネ風の面をYouTube埋め込みに置き換える
-  var frame = document.querySelector('[data-youtube]');
+  // 目次：埋め込みをその時刻から再生（JSが無ければリンクどおりYouTubeが開く）
+  var frame = document.querySelector('[data-youtube] iframe');
   if (frame && c.youtubeId) {
-    frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtubeId) +
-      '" title="山本先生とジビエの話" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+    document.querySelectorAll('[data-start]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtubeId) +
+          '?rel=0&playsinline=1&autoplay=1&start=' + a.getAttribute('data-start');
+        frame.parentNode.scrollIntoView({ block: 'center' });
+      });
+    });
   }
 })();
