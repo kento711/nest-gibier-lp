@@ -23,6 +23,11 @@ a{color:inherit;text-decoration:none}
 .tbc{font-size:.88em;color:var(--mute);border-bottom:1px dotted #6d655a;white-space:nowrap}
 .tbc.wrapok{white-space:normal}
 
+/* 1〜2文字だけ次の行に回らないよう、<wbr>の位置（文節）でだけ折り返す */
+.kw{word-break:keep-all;overflow-wrap:anywhere}
+/* 対応ブラウザでは、最後の行が短くなりすぎないよう折り返しを整える */
+h1,h2,h3,h4,h5,p,li,dd{text-wrap:pretty}
+
 /* 写真が入るまでの面：暗い地＋質感＋小さな明朝 */
 .slab{position:relative;overflow:hidden;isolation:isolate;
   background:
@@ -106,7 +111,7 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 .sec-h h2.vtitle{font-size:30px;line-height:1.55;letter-spacing:.04em}
 .chapters{max-width:1040px;margin:30px auto 0}
 .chap-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.chap-h .k{font-size:11px;letter-spacing:.3em;color:var(--ember)}
+.chap-h .k{font-size:11px;letter-spacing:.3em;color:var(--ember);word-break:keep-all}
 .yt-link{font-size:13px;color:var(--sub);letter-spacing:.08em;border-bottom:1px solid #4a433a;white-space:nowrap}
 .chapters ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
 .chapters li a{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
