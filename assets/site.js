@@ -5,8 +5,8 @@
   document.querySelectorAll('[data-link]').forEach(function (a) {
     var url = c[a.getAttribute('data-link')];
     if (!url) return;
+    // LINEなどのアプリ内ブラウザでは新しいタブが開けないことがあるため、同じタブで開く
     a.href = url;
-    if (/^https?:/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; }
   });
 
   // 動画IDが入ったら、サムネ風の面をYouTube埋め込みに置き換える
