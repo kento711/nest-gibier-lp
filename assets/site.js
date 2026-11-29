@@ -5,8 +5,12 @@
   document.querySelectorAll('[data-link]').forEach(function (a) {
     var url = c[a.getAttribute('data-link')];
     if (!url) return;
-    // LINEなどのアプリ内ブラウザでは新しいタブが開けないことがあるため、同じタブで開く
     a.href = url;
+    // 外部サイトは新しいタブで開き、LPを残す
+    if (/^https?:/.test(url)) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
   });
 
   // 目次：埋め込みをその時刻から再生（JSが無ければリンクどおりYouTubeが開く）
