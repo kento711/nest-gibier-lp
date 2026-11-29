@@ -13,18 +13,22 @@
     }
   });
 
-  // 目次：埋め込みをその時刻から再生（JSが無ければリンクどおりYouTubeが開く）
-  var frame = document.querySelector('[data-youtube] iframe');
-  if (frame && c.youtubeId) {
-    document.querySelectorAll('[data-start]').forEach(function (a) {
+  // 目次：同じセクションの埋め込みをその時刻から再生（JSが無ければリンクどおりYouTubeが開く）
+  // 動画IDは data-youtube の値、空なら NEST_CONFIG.youtubeId
+  document.querySelectorAll('[data-youtube]').forEach(function (box) {
+    var frame = box.querySelector('iframe');
+    var id = box.getAttribute('data-youtube') || c.youtubeId;
+    var sec = box.closest('section');
+    if (!frame || !id || !sec) return;
+    sec.querySelectorAll('[data-start]').forEach(function (a) {
       a.addEventListener('click', function (e) {
         e.preventDefault();
-        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtubeId) +
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
           '?rel=0&playsinline=1&autoplay=1&start=' + a.getAttribute('data-start');
-        frame.parentNode.scrollIntoView({ block: 'center' });
+        box.scrollIntoView({ block: 'center' });
       });
     });
-  }
+  });
 
   // スマホの固定ボタン：ヒーローを過ぎたら出し、注文欄・個人の方へ・フッターが見えている間は隠す
   var sticky = document.querySelector('.sticky-line');
