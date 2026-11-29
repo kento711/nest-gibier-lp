@@ -139,9 +139,11 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 .price-grid{display:grid;grid-template-columns:5fr 6fr;gap:70px;align-items:start}
 .price-card{position:relative;padding:44px 44px 40px;--s1:#2b1e16;--s2:#120e0b;border:1px solid #3a322a}
 .price-card .k{font-size:12px;letter-spacing:.2em;color:var(--mute)}
-.price-card .v{font-family:var(--serif);font-size:56px;font-weight:600;letter-spacing:.04em;margin:14px 0 4px;line-height:1.3}
+.price-card .v{font-family:var(--serif);font-size:56px;font-weight:600;letter-spacing:.04em;margin:14px 0 4px;line-height:1.3;white-space:nowrap}
 .price-card .v small{font-size:20px;margin-left:4px}
 .price-card .t{font-size:14px;color:var(--sub)}
+.price-card .note{margin-top:14px;font-size:13px;line-height:1.9;color:var(--sub)}
+.price-card .t + .note{margin-top:22px;padding-top:18px;border-top:1px solid #3a322a}
 .terms{border-top:1px solid #3a342d}
 .terms div{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px}
 .terms dt{color:var(--mute);font-size:13px;letter-spacing:.12em;padding-top:2px}
