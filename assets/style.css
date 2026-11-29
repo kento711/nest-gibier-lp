@@ -1,4 +1,4 @@
-/* NEST × 森の恵み工房 ジビエLP（サンプル）
+/* NEST × 森のめぐみ工房なかの ジビエLP（サンプル）
    土台：案01「墨と炭」／NESTのジビエとは：案03「山の記録」の写真の並べ方 */
 :root{
   --bg:#0e0d0b;--bg2:#151310;--bg3:#1b1814;--ink:#ebe4d6;--sub:#cfc7b8;--mute:#9a9183;--line:#2c2823;
@@ -193,6 +193,7 @@ footer{border-top:1px solid var(--line);padding:90px 0 40px;background:#0a0908}
 .foot{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:start}
 .foot .logo img{height:84px;width:auto}
 .foot .name{font-family:var(--serif);font-size:20px;letter-spacing:.14em;margin-top:24px}
+@media (max-width:760px){.foot .name{font-size:18px;letter-spacing:.1em}}
 .foot .name small{display:block;font-family:var(--sans);font-size:12px;color:var(--mute);letter-spacing:.1em;margin-top:6px}
 .links a{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);font-size:15px;letter-spacing:.1em}
 .links a:first-child{border-top:1px solid var(--line)}
