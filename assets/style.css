@@ -100,6 +100,7 @@ section{padding:140px 0;border-top:1px solid var(--line)}
 .reel-head{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-bottom:14px}
 .reel{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#070706;padding:8px}
 .reel .fr{aspect-ratio:4/5}
+.reel .kaitai img{object-position:50% 6%}
 .reel .no{position:absolute;left:12px;top:10px;z-index:2;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.85);letter-spacing:.1em}
 .reel-cap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 8px}
 .reel-cap div{padding:24px 18px 0 0;border-top:2px solid var(--ember);margin-top:22px}
