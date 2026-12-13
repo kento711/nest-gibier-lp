@@ -71,9 +71,6 @@ blockquote{font-size:clamp(16px,1.55vw,22px);word-break:keep-all}
 .steps li{position:relative;padding:20px 0 20px 52px;border-top:1px solid var(--rule);font-size:15px}
 .steps li:before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;left:0;color:var(--rust);font:italic 23px/1.5 Georgia}
 .order-cta{background:var(--mist);padding:clamp(22px,3.5vw,54px)}
-.order-cta p:last-child{margin-top:16px;font-size:13px}
-#sample{background:var(--paper);padding:18px;font-size:15px;user-select:all}
-#copy{color:var(--pine);font:inherit;font-size:14px;background:none;border:none;border-bottom:1px solid;margin:9px 0 0}
 .order-cta .line{margin-top:24px}
 .talk{background:#f1eadc}
 .films,.activities{align-items:start;gap:4%}
