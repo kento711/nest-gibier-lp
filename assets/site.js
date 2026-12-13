@@ -35,23 +35,3 @@ if ('IntersectionObserver' in window) {
   });
   document.querySelectorAll('.hero, .order, .end, footer').forEach(el => observer.observe(el));
 }
-
-// クリップボードの利用が制限された場合は文例を選択する。
-const button = document.querySelector('#copy');
-if (navigator.clipboard) {
-  button.hidden = false;
-  button.addEventListener('click', async () => {
-    const sample = document.querySelector('#sample');
-    try {
-      await navigator.clipboard.writeText(sample.textContent);
-      button.textContent = 'コピーしました';
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(sample);
-      const selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      button.textContent = '選択した文をコピーしてください';
-    }
-  });
-}
